@@ -1,4 +1,4 @@
-import { CITIES } from '../cities'
+import { CITIES, CITY_ALIASES } from '../cities'
 import data from '../data/itinerary.json'
 
 const TOTAL_DAYS = 21
@@ -32,8 +32,8 @@ export function Hero({ tripState }) {
   if (phase === 'post') {
     const visited = [...new Set(
       data.days
-        .map(d => d.city)
-        .filter(c => !['Sydney', 'Hong Kong', 'Brussels'].includes(c))
+        .map(d => CITY_ALIASES[d.city] || d.city)
+        .filter(c => !['Sydney', 'Hong Kong'].includes(c))
     )]
     return (
       <div className="hero" style={{ background: '#1A1A1A' }}>

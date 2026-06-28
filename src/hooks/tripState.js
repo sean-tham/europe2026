@@ -1,3 +1,5 @@
+import { CITY_ALIASES } from '../cities'
+
 const TRIP_START = '2026-07-11'
 const TRIP_END   = '2026-08-01'
 
@@ -35,8 +37,8 @@ export function computeTripState(now, data) {
     || data.days.find(d => d.dateISO >= today)
     || data.days[0]
 
-  const currentCity = currentSegment.city
-  const dayNumber   = currentSegment.dayNumber
+  let currentCity = CITY_ALIASES[currentSegment.city] || currentSegment.city
+  const dayNumber = currentSegment.dayNumber
 
   // Next activity: first activity across today's segments with time > now
   let nextActivity = null
@@ -64,7 +66,9 @@ export function computeTripState(now, data) {
     }
   }
 
-  const accommodation = data.accommodation.find(a => a.city === currentCity) || null
+  const accommodation = data.accommodation
+    .filter(a => a.city === currentCity)
+    .sort((a, b) => (b.nights || 0) - (a.nights || 0))[0] || null
 
   return { phase: 'live', dayNumber, currentCity, todaySegments, nextActivity, accommodation }
 }

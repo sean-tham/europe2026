@@ -17,5 +17,11 @@ export const NAV_CITIES = ['London', 'Edinburgh', 'Antwerp', 'Ghent']
 export const DAY_TRIPS = {
   London:    ['Bath'],
   Edinburgh: ['Highlands'],
+  Antwerp:   ['Tomorrowland'],
   Ghent:     ['Bruges'],
+}
+
+export const CITY_ALIASES = {
+  'London / EDI': 'Edinburgh',
+  'Brussels':     'Antwerp',
 }

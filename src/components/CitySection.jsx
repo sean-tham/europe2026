@@ -1,11 +1,15 @@
-import { CITIES } from '../cities'
+import { CITIES, CITY_ALIASES } from '../cities'
 import { DayBlock } from './DayBlock'
 import data from '../data/itinerary.json'
 
 export function CitySection({ cityName }) {
   const meta = CITIES[cityName] || { flag: '', color: '#1A1A1A' }
-  const segments = data.days.filter(d => d.city === cityName)
-  const accommodation = data.accommodation.find(a => a.city === cityName)
+  const segments = data.days.filter(
+    d => d.city === cityName || CITY_ALIASES[d.city] === cityName
+  )
+  const accommodation = data.accommodation
+    .filter(a => a.city === cityName)
+    .sort((a, b) => (b.nights || 0) - (a.nights || 0))[0]
 
   if (segments.length === 0) return null
 
