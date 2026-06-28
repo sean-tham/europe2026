@@ -2,7 +2,10 @@ const TRIP_START = '2026-07-11'
 const TRIP_END   = '2026-08-01'
 
 function toISO(date) {
-  return date.toISOString().slice(0, 10)
+  const y = date.getFullYear()
+  const m = String(date.getMonth() + 1).padStart(2, '0')
+  const d = String(date.getDate()).padStart(2, '0')
+  return `${y}-${m}-${d}`
 }
 
 function timeToMins(str) {
