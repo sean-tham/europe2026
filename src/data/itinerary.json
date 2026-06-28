@@ -1,0 +1,1097 @@
+{
+  "meta": {
+    "title": "Europe 2026",
+    "subtitle": "11 Jul – 1 Aug · Cathay Pacific DY64UG",
+    "startDate": "2026-07-11",
+    "endDate": "2026-08-01",
+    "generatedAt": "2026-06-28T15:41:27"
+  },
+  "days": [
+    {
+      "dayNumber": 0,
+      "dateISO": "2026-07-11",
+      "dateLabel": "Sat 11 Jul",
+      "city": "Hong Kong",
+      "activities": [
+        {
+          "time": "23:15",
+          "title": "✈ CX255  Hong Kong → London",
+          "venue": "HKG T1 → London Heathrow T3",
+          "transport": "Departs 23:15 · Arrives 06:20 Sun",
+          "bookingRef": "DY64UG",
+          "details": "Seat 31C",
+          "tips": "Overnight flight"
+        }
+      ]
+    },
+    {
+      "dayNumber": 0,
+      "dateISO": "2026-07-11",
+      "dateLabel": "Sat 11 Jul",
+      "city": "Sydney",
+      "activities": [
+        {
+          "time": "10:10",
+          "title": "✈ CX162  Sydney → Hong Kong",
+          "venue": "Sydney Kingsford Smith T1",
+          "transport": "Departs 10:10 · Arrives HKG 17:45",
+          "bookingRef": "DY64UG",
+          "details": "Seat 31C",
+          "tips": "Premium Economy · 2PC bags free"
+        }
+      ]
+    },
+    {
+      "dayNumber": 1,
+      "dateISO": "2026-07-12",
+      "dateLabel": "Sun 12 Jul",
+      "city": "London",
+      "activities": [
+        {
+          "time": "06:20",
+          "title": "✈ Arrival London Heathrow T3",
+          "venue": "Heathrow T3 → Fitzrovia Airbnb",
+          "transport": "Taxi/Tube to Tottenham St · Airbnb ready",
+          "bookingRef": "HMNXHHAY55",
+          "details": "Check-in 3pm",
+          "tips": "Flat available – arrive & settle"
+        },
+        {
+          "time": "12:00",
+          "title": "🍖 Sunday Roast Lunch",
+          "venue": "Hawksmoor Seven Dials",
+          "tips": "12pm reservation"
+        },
+        {
+          "time": "14:00",
+          "title": "🏛 British Museum – Guided Highlights Tour",
+          "venue": "British Museum, Great Russell St",
+          "tips": "2:00–3:30pm"
+        },
+        {
+          "time": "19:00",
+          "title": "🎭 The Play That Goes Wrong",
+          "venue": "Duchess Theatre"
+        }
+      ]
+    },
+    {
+      "dayNumber": 2,
+      "dateISO": "2026-07-13",
+      "dateLabel": "Mon 13 Jul",
+      "city": "London",
+      "activities": [
+        {
+          "time": "10:00",
+          "title": "🚶 Guided Walking Tour – Royal London",
+          "venue": "Buckingham Palace · Westminster · Parliament",
+          "tips": "11am Changing of the Guard"
+        },
+        {
+          "time": "13:45",
+          "title": "🫖 Afternoon Tea",
+          "venue": "Fortnum & Mason",
+          "tips": "1:45pm"
+        },
+        {
+          "time": "19:45",
+          "title": "🎵 ABBA Voyage",
+          "venue": "ABBA Arena, Stratford",
+          "transport": "Tube to Stratford",
+          "tips": "Dress up!"
+        }
+      ]
+    },
+    {
+      "dayNumber": 3,
+      "dateISO": "2026-07-14",
+      "dateLabel": "Tue 14 Jul",
+      "city": "London",
+      "activities": [
+        {
+          "time": "09:30",
+          "title": "🏰 Tower of London",
+          "venue": "Tower of London",
+          "tips": "Pre-book online"
+        },
+        {
+          "time": "12:30",
+          "title": "🥩 Lunch – Borough Market",
+          "venue": "Borough Market, Southwark"
+        },
+        {
+          "time": "14:15",
+          "title": "🌿 Sky Garden",
+          "venue": "20 Fenchurch St (Walkie Talkie)",
+          "tips": "Free timed entry – book NOW"
+        },
+        {
+          "time": "15:30",
+          "title": "🌉 Millennium Bridge walk",
+          "venue": "Southbank"
+        },
+        {
+          "time": "Evening",
+          "title": "🍽 Dinner – Tomorrowland Crew",
+          "venue": "TBC"
+        }
+      ]
+    },
+    {
+      "dayNumber": 4,
+      "dateISO": "2026-07-15",
+      "dateLabel": "Wed 15 Jul",
+      "city": "Bath",
+      "activities": [
+        {
+          "time": "09:30",
+          "title": "🚆 Train to Bath",
+          "venue": "London Paddington → Bath Spa",
+          "transport": "GWR · ~1h20",
+          "tips": "Book in advance"
+        },
+        {
+          "time": "11:00",
+          "title": "🏛 Roman Baths",
+          "venue": "Roman Baths, Bath"
+        },
+        {
+          "time": "14:00",
+          "title": "🚶 Walking Tour of Bath",
+          "venue": "Bath City Centre",
+          "tips": "2 hours"
+        }
+      ]
+    },
+    {
+      "dayNumber": 4,
+      "dateISO": "2026-07-15",
+      "dateLabel": "Wed 15 Jul",
+      "city": "London",
+      "activities": [
+        {
+          "time": "18:43",
+          "title": "🚆 Return Train to London",
+          "venue": "Bath Spa → London Paddington",
+          "transport": "GWR · Departs 18:43"
+        }
+      ]
+    },
+    {
+      "dayNumber": 5,
+      "dateISO": "2026-07-16",
+      "dateLabel": "Thu 16 Jul",
+      "city": "London",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "☕ Notting Hill & Portobello Road",
+          "venue": "Portobello Road Market"
+        },
+        {
+          "time": "20:45",
+          "title": "🎭 Oh Mary!",
+          "venue": "Trafalgar Theatre",
+          "tips": "8:45pm"
+        }
+      ]
+    },
+    {
+      "dayNumber": 6,
+      "dateISO": "2026-07-17",
+      "dateLabel": "Fri 17 Jul",
+      "city": "Edinburgh",
+      "activities": [
+        {
+          "time": "13:40",
+          "title": "🏠 Check-in Rose Street Airbnb",
+          "venue": "Rose Street 3F1/194, EH2 4AZ",
+          "transport": "Key safe · Code sent 48hrs prior",
+          "bookingRef": "HMZSBBS32K",
+          "details": "Check-in 3pm"
+        },
+        {
+          "time": "Afternoon",
+          "title": "🌳 Princes Street Gardens + Calton Hill",
+          "venue": "Princes St / Calton Hill",
+          "tips": "Best city views from Calton Hill"
+        },
+        {
+          "time": "19:00",
+          "title": "🍽 Dinner in New Town + Jazz Festival",
+          "venue": "George St / Thistle St area",
+          "tips": "Jazz & Blues Festival 18–27 Jul"
+        }
+      ]
+    },
+    {
+      "dayNumber": 6,
+      "dateISO": "2026-07-17",
+      "dateLabel": "Fri 17 Jul",
+      "city": "London / EDI",
+      "activities": [
+        {
+          "time": "09:30",
+          "title": "🚆 LNER Train – London → Edinburgh",
+          "venue": "King's Cross → Edinburgh Waverley",
+          "transport": "Departs 09:30 · Arrives 13:40",
+          "tips": "Book seat reservations"
+        }
+      ]
+    },
+    {
+      "dayNumber": 7,
+      "dateISO": "2026-07-18",
+      "dateLabel": "Sat 18 Jul",
+      "city": "Edinburgh",
+      "activities": [
+        {
+          "time": "10:00",
+          "title": "🏰 Guided Walking Tour – Old Town & Castle",
+          "venue": "Edinburgh Castle · Royal Mile · Grassmarket",
+          "tips": "10:00–12:30"
+        },
+        {
+          "time": "13:00",
+          "title": "🍺 Lunch at Grassmarket",
+          "venue": "Grassmarket"
+        },
+        {
+          "time": "14:30",
+          "title": "🦌 Holyrood Palace or Dynamic Earth",
+          "venue": "Palace of Holyroodhouse / Dynamic Earth"
+        },
+        {
+          "time": "Evening",
+          "title": "🎵 Jazz Festival Evening Show",
+          "venue": "Assembly Rooms, George St",
+          "tips": "Book at edinburghjazzfestival.com"
+        }
+      ]
+    },
+    {
+      "dayNumber": 8,
+      "dateISO": "2026-07-19",
+      "dateLabel": "Sun 19 Jul",
+      "city": "Edinburgh",
+      "activities": [
+        {
+          "time": "10:00",
+          "title": "🛍 Stockbridge Market",
+          "venue": "Stockbridge Market",
+          "tips": "Artisan food & crafts"
+        },
+        {
+          "time": "11:30",
+          "title": "🚶 Dean Village + Water of Leith Walk",
+          "venue": "Dean Village"
+        },
+        {
+          "time": "13:00",
+          "title": "🎉 Edinburgh Festival Carnival Parade",
+          "venue": "City Centre"
+        },
+        {
+          "time": "15:00",
+          "title": "🥾 Arthur's Seat or Salisbury Crags Hike",
+          "venue": "Holyrood Park",
+          "tips": "~1.5h return"
+        }
+      ]
+    },
+    {
+      "dayNumber": 9,
+      "dateISO": "2026-07-20",
+      "dateLabel": "Mon 20 Jul",
+      "city": "Edinburgh",
+      "activities": [
+        {
+          "time": "20:00",
+          "title": "🍽 Casual Dinner near Airbnb",
+          "venue": "New Town"
+        }
+      ]
+    },
+    {
+      "dayNumber": 9,
+      "dateISO": "2026-07-20",
+      "dateLabel": "Mon 20 Jul",
+      "city": "Highlands",
+      "activities": [
+        {
+          "time": "07:30",
+          "title": "🏔 Full-Day Highlands Trip – Glencoe + Rannoch Moor",
+          "venue": "Glencoe · Rannoch Moor · Lochs",
+          "transport": "Full-day guided tour · Return ~7:30–8pm"
+        }
+      ]
+    },
+    {
+      "dayNumber": 10,
+      "dateISO": "2026-07-21",
+      "dateLabel": "Tue 21 Jul",
+      "city": "Edinburgh",
+      "activities": [
+        {
+          "time": "08:30",
+          "title": "⛳ Golf – 9 Holes",
+          "venue": "Option A: Braid Hills (~£42) · Option B: North Berwick (~£320)",
+          "transport": "Braid Hills: book edinburghleisure.co.uk · North Berwick: northberwickgolfclub.com",
+          "tips": "Braid Hills = scenic city views, affordable · North Berwick = iconic links, premium"
+        },
+        {
+          "time": "12:00",
+          "title": "🏛 National Museum of Scotland",
+          "venue": "Chambers St, Old Town",
+          "tips": "Free entry · Rooftop terrace views"
+        },
+        {
+          "time": "14:00",
+          "title": "🥃 Scotch Whisky Experience",
+          "venue": "Castlehill, Royal Mile",
+          "transport": "Walk from museum · Book online",
+          "tips": "Guided tasting tour · ~1hr · ~£20"
+        },
+        {
+          "time": "Evening",
+          "title": "🍽 Special Dinner",
+          "venue": "TBC",
+          "tips": "The Kitchin (Leith) or Timberyard – book ahead"
+        }
+      ]
+    },
+    {
+      "dayNumber": 11,
+      "dateISO": "2026-07-22",
+      "dateLabel": "Wed 22 Jul",
+      "city": "Antwerp",
+      "activities": [
+        {
+          "time": "~16:30",
+          "title": "🚆 Train Brussels Airport → Antwerp",
+          "venue": "Brussels Airport → Antwerp Centraal",
+          "transport": "SNCB · ~40 min"
+        },
+        {
+          "time": "15:00",
+          "title": "🏠 Check-in Numa Antwerp Opera",
+          "venue": "Frankrijklei 31, 2000 Antwerp",
+          "transport": "Check-in from 15:00",
+          "bookingRef": "6979.628.421",
+          "details": "PIN: 3458",
+          "tips": "1 night · No meals"
+        }
+      ]
+    },
+    {
+      "dayNumber": 11,
+      "dateISO": "2026-07-22",
+      "dateLabel": "Wed 22 Jul",
+      "city": "Edinburgh",
+      "activities": [
+        {
+          "time": "11:00",
+          "title": "🏠 Checkout Rose Street Airbnb",
+          "venue": "Rose Street 3F1/194, EH2 4AZ",
+          "transport": "Checkout by 11:00am",
+          "bookingRef": "HMZSBBS32K",
+          "tips": "⚠ Be at airport by 11:50 (check-in closes 60 min before)"
+        },
+        {
+          "time": "12:50",
+          "title": "✈ SN2064  Edinburgh → Brussels",
+          "venue": "Edinburgh Airport → Brussels Airport",
+          "transport": "Brussels Airlines · Departs 12:50 · Arrives 15:30",
+          "bookingRef": "8YRZU8",
+          "details": "Economy Classic",
+          "tips": "Ticket: 0822303688970 · 1x23kg bag"
+        }
+      ]
+    },
+    {
+      "dayNumber": 12,
+      "dateISO": "2026-07-23",
+      "dateLabel": "Thu 23 Jul",
+      "city": "Antwerp",
+      "activities": [
+        {
+          "time": "11:00",
+          "title": "🏠 Checkout Numa · Check-in B&B Hotel",
+          "venue": "B&B Hotel Antwerp",
+          "transport": "Checkout Numa by 11am · Check-in B&B Hotel",
+          "tips": "4 nights – Tomorrowland base"
+        }
+      ]
+    },
+    {
+      "dayNumber": 13,
+      "dateISO": "2026-07-24",
+      "dateLabel": "Fri 24 Jul",
+      "city": "Tomorrowland",
+      "activities": [
+        {
+          "time": "All day",
+          "title": "🎪 TOMORROWLAND – Day 1",
+          "venue": "Boom, Belgium (~30 min from Antwerp)",
+          "transport": "Shuttle or train from Antwerp"
+        }
+      ]
+    },
+    {
+      "dayNumber": 14,
+      "dateISO": "2026-07-25",
+      "dateLabel": "Sat 25 Jul",
+      "city": "Tomorrowland",
+      "activities": [
+        {
+          "time": "All day",
+          "title": "🎪 TOMORROWLAND – Day 2",
+          "venue": "Boom, Belgium",
+          "transport": "Shuttle or train from Antwerp"
+        }
+      ]
+    },
+    {
+      "dayNumber": 15,
+      "dateISO": "2026-07-26",
+      "dateLabel": "Sun 26 Jul",
+      "city": "Tomorrowland",
+      "activities": [
+        {
+          "time": "All day",
+          "title": "🎪 TOMORROWLAND – Day 3",
+          "venue": "Boom, Belgium",
+          "transport": "Shuttle or train from Antwerp"
+        }
+      ]
+    },
+    {
+      "dayNumber": 16,
+      "dateISO": "2026-07-27",
+      "dateLabel": "Mon 27 Jul",
+      "city": "Ghent",
+      "activities": [
+        {
+          "time": "15:00",
+          "title": "🏠 Checkout B&B Hotel · Check-in ONE TWO FOUR",
+          "venue": "Bagattenstraat 124, 9000 Ghent",
+          "transport": "Antwerp → Ghent ~50 min by train",
+          "bookingRef": "6499.955.766",
+          "details": "PIN: 5767",
+          "tips": "Breakfast included · Suite with Balcony"
+        },
+        {
+          "time": "18:00",
+          "title": "🚶 Legends Walking Tour – Ghent by Night (FREE)",
+          "venue": "Legends Tours · legendstours.be/gent-by-night-free",
+          "transport": "Meet at meeting point per website",
+          "tips": "Free tour – tip the guide · ~2hrs"
+        },
+        {
+          "time": "Evening",
+          "title": "🌉 Medieval Centre Walk",
+          "venue": "Korenlei & Graslei · Oudburg & Kraanlei · Belfry · Graffiti Street",
+          "tips": "Ghent lit up at night is stunning"
+        }
+      ]
+    },
+    {
+      "dayNumber": 17,
+      "dateISO": "2026-07-28",
+      "dateLabel": "Tue 28 Jul",
+      "city": "Bruges",
+      "activities": [
+        {
+          "time": "09:00",
+          "title": "🚆 Train to Bruges",
+          "venue": "Ghent Sint-Pieters → Bruges",
+          "transport": "Train every 30 min · ~30 min journey · ~€7",
+          "tips": "Trains from Ghent Sint-Pieters station"
+        },
+        {
+          "time": "10:00",
+          "title": "⛪ Basilica of the Holy Blood",
+          "venue": "Basilica of the Holy Blood, Burg Square",
+          "tips": "One of Belgium's most venerated relics"
+        },
+        {
+          "time": "11:00",
+          "title": "🚣 Canal Boat Tour",
+          "venue": "Bruges Canals",
+          "transport": "Various departure points in the centre",
+          "tips": "~30 min · Book at the dock"
+        },
+        {
+          "time": "12:30",
+          "title": "🧇 Lizzie's Waffles",
+          "venue": "Lizzie's Waffles, Bruges",
+          "tips": "Famous local spot"
+        },
+        {
+          "time": "Afternoon",
+          "title": "🥂 Tapas Bar Est",
+          "venue": "foodbarest.be",
+          "tips": "tapas + drinks"
+        },
+        {
+          "time": "Evening",
+          "title": "🍽 De Gastro",
+          "venue": "degastro.be",
+          "tips": "Dinner option in Bruges"
+        }
+      ]
+    },
+    {
+      "dayNumber": 17,
+      "dateISO": "2026-07-28",
+      "dateLabel": "Tue 28 Jul",
+      "city": "Ghent",
+      "activities": [
+        {
+          "time": "Late eve",
+          "title": "🚆 Return Train to Ghent",
+          "venue": "Bruges → Ghent Sint-Pieters",
+          "transport": "Last trains run ~11pm · ~30 min",
+          "tips": "Or stay in Bruges for dinner & return after"
+        }
+      ]
+    },
+    {
+      "dayNumber": 18,
+      "dateISO": "2026-07-29",
+      "dateLabel": "Wed 29 Jul",
+      "city": "Ghent",
+      "activities": [
+        {
+          "time": "Morning",
+          "title": "🏛 Ghent Altarpiece – St Bavo's Cathedral",
+          "venue": "St Bavo's Cathedral, Sint-Baafsplein",
+          "transport": "Pre-book timed entry at visitgent.be",
+          "tips": "Van Eyck masterpiece – world's greatest painting · ~€10 · book NOW"
+        },
+        {
+          "time": "11:00",
+          "title": "🏰 Gravensteen Castle",
+          "venue": "Gravensteen, Sint-Veerleplein",
+          "tips": "Castle of the Counts · ~1hr · €14"
+        },
+        {
+          "time": "13:00",
+          "title": "🍟 Lunch in Patershol",
+          "venue": "Patershol neighbourhood",
+          "tips": "Best restaurant street in Ghent"
+        },
+        {
+          "time": "20:00",
+          "title": "🍽 Special Dinner – Options:",
+          "venue": "Hof van Cleve / Le Julien / Restaurant Moscou",
+          "tips": "See options below – book in advance"
+        }
+      ]
+    },
+    {
+      "dayNumber": 19,
+      "dateISO": "2026-07-30",
+      "dateLabel": "Thu 30 Jul",
+      "city": "Brussels",
+      "activities": [
+        {
+          "time": "13:05",
+          "title": "✈ CX294  Brussels → Hong Kong",
+          "venue": "Brussels Airport → HKG T1",
+          "transport": "Departs 13:05 · Arrives 06:35 Fri",
+          "bookingRef": "DY64UG",
+          "details": "Seat 31K",
+          "tips": "Premium Economy · 11h30"
+        }
+      ]
+    },
+    {
+      "dayNumber": 19,
+      "dateISO": "2026-07-30",
+      "dateLabel": "Thu 30 Jul",
+      "city": "Ghent",
+      "activities": [
+        {
+          "time": "09:00",
+          "title": "🏠 Checkout ONE TWO FOUR + Transfer to Brussels",
+          "venue": "Bagattenstraat 124, 9000 Ghent",
+          "transport": "Leave by 9:00am · 50-60 min to Brussels Airport",
+          "bookingRef": "6499.955.766",
+          "tips": "⚠ CX294 check-in closes ~10:05am"
+        }
+      ]
+    },
+    {
+      "dayNumber": 20,
+      "dateISO": "2026-08-01",
+      "dateLabel": "Fri 1 Aug",
+      "city": "Sydney",
+      "activities": [
+        {
+          "time": "00:45",
+          "title": "✈ CX181  Hong Kong → Sydney",
+          "venue": "HKG T1 → Sydney T1",
+          "transport": "Departs 00:45 · Arrives 11:45",
+          "bookingRef": "DY64UG",
+          "details": "Seat 31K",
+          "tips": "Premium Economy · 9h00 · Home!"
+        }
+      ]
+    }
+  ],
+  "flights": [
+    {
+      "dateLabel": "Date",
+      "type": "Type",
+      "from": "From",
+      "to": "To",
+      "departs": "Departs",
+      "arrives": "Arrives",
+      "carrier": "Carrier / Flight",
+      "bookingRef": "Booking Ref",
+      "seat": "Seat",
+      "notes": "Notes"
+    },
+    {
+      "dateLabel": "Sat 11 Jul",
+      "dateISO": "2026-07-11",
+      "type": "✈ Flight",
+      "from": "Sydney (SYD) T1",
+      "to": "Hong Kong (HKG) T1",
+      "departs": "10:10",
+      "arrives": "17:45",
+      "carrier": "Cathay Pacific CX162",
+      "bookingRef": "DY64UG",
+      "seat": "31C",
+      "notes": "Premium Economy · 9h35"
+    },
+    {
+      "dateLabel": "Sat 11 Jul",
+      "dateISO": "2026-07-11",
+      "type": "✈ Flight",
+      "from": "Hong Kong (HKG) T1",
+      "to": "London Heathrow (LHR) T3",
+      "departs": "23:15",
+      "arrives": "06:20 (12 Jul)",
+      "carrier": "Cathay Pacific CX255",
+      "bookingRef": "DY64UG",
+      "seat": "31C",
+      "notes": "Premium Economy · 14h05 · Overnight"
+    },
+    {
+      "dateLabel": "Wed 22 Jul",
+      "dateISO": "2026-07-22",
+      "type": "✈ Flight",
+      "from": "Edinburgh (EDI)",
+      "to": "Brussels (BRU)",
+      "departs": "12:50",
+      "arrives": "15:30",
+      "carrier": "Brussels Airlines SN2064",
+      "bookingRef": "8YRZU8",
+      "seat": "Economy",
+      "notes": "Ticket: 0822303688970 · Check-in closes 11:50am"
+    },
+    {
+      "dateLabel": "Wed 22 Jul",
+      "dateISO": "2026-07-22",
+      "type": "🚆 Train",
+      "from": "Brussels Airport",
+      "to": "Antwerp Centraal",
+      "departs": "~16:30",
+      "arrives": "~17:10",
+      "carrier": "SNCB",
+      "notes": "~40 min · Buy at airport"
+    },
+    {
+      "dateLabel": "Thu 30 Jul",
+      "dateISO": "2026-07-30",
+      "type": "✈ Flight",
+      "from": "Brussels (BRU)",
+      "to": "Hong Kong (HKG) T1",
+      "departs": "13:05",
+      "arrives": "06:35 (31 Jul)",
+      "carrier": "Cathay Pacific CX294",
+      "bookingRef": "DY64UG",
+      "seat": "31K",
+      "notes": "Premium Economy · 11h30 · ⚠ Arrive airport by 10:05am"
+    },
+    {
+      "dateLabel": "Fri 1 Aug",
+      "dateISO": "2026-08-01",
+      "type": "✈ Flight",
+      "from": "Hong Kong (HKG) T1",
+      "to": "Sydney (SYD) T1",
+      "departs": "00:45",
+      "arrives": "11:45",
+      "carrier": "Cathay Pacific CX181",
+      "bookingRef": "DY64UG",
+      "seat": "31K",
+      "notes": "Premium Economy · 9h00"
+    },
+    {
+      "dateLabel": "Wed 15 Jul",
+      "dateISO": "2026-07-15",
+      "type": "🚆 Train",
+      "from": "London Paddington",
+      "to": "Bath Spa",
+      "departs": "09:30",
+      "arrives": "~10:50",
+      "carrier": "GWR",
+      "notes": "~1h20"
+    },
+    {
+      "dateLabel": "Wed 15 Jul",
+      "dateISO": "2026-07-15",
+      "type": "🚆 Train",
+      "from": "Bath Spa",
+      "to": "London Paddington",
+      "departs": "18:43",
+      "arrives": "~20:05",
+      "carrier": "GWR",
+      "notes": "Return"
+    },
+    {
+      "dateLabel": "Fri 17 Jul",
+      "dateISO": "2026-07-17",
+      "type": "🚆 Train",
+      "from": "London King's Cross",
+      "to": "Edinburgh Waverley",
+      "departs": "09:30",
+      "arrives": "13:40",
+      "carrier": "LNER",
+      "notes": "Seat reservation required"
+    },
+    {
+      "dateLabel": "Mon 20 Jul",
+      "dateISO": "2026-07-20",
+      "type": "🚌 Tour",
+      "from": "Edinburgh",
+      "to": "Glencoe / Highlands",
+      "departs": "~07:30",
+      "arrives": "~19:30",
+      "carrier": "Guided Day Tour",
+      "notes": "Full day"
+    },
+    {
+      "dateLabel": "Mon 27 Jul",
+      "dateISO": "2026-07-27",
+      "type": "🚆 Train",
+      "from": "Antwerp Centraal",
+      "to": "Ghent Sint-Pieters",
+      "departs": "~12:00",
+      "arrives": "~12:50",
+      "carrier": "NMBS/SNCB",
+      "notes": "~50 min · Direct"
+    },
+    {
+      "dateLabel": "Tue 28 Jul",
+      "dateISO": "2026-07-28",
+      "type": "🚆 Train",
+      "from": "Ghent Sint-Pieters",
+      "to": "Bruges",
+      "departs": "~09:00",
+      "arrives": "~09:30",
+      "carrier": "NMBS/SNCB",
+      "notes": "€7 · Every 30 min"
+    },
+    {
+      "dateLabel": "Tue 28 Jul",
+      "dateISO": "2026-07-28",
+      "type": "🚆 Train",
+      "from": "Bruges",
+      "to": "Ghent Sint-Pieters",
+      "departs": "~21:00",
+      "arrives": "~21:30",
+      "carrier": "NMBS/SNCB",
+      "notes": "Return – last trains ~11pm"
+    },
+    {
+      "dateLabel": "Thu 30 Jul",
+      "dateISO": "2026-07-30",
+      "type": "🚕 Taxi/Uber",
+      "from": "ONE TWO FOUR Hotel, Ghent",
+      "to": "Brussels Airport (BRU)",
+      "departs": "~09:00",
+      "arrives": "~10:00",
+      "carrier": "Taxi or Uber",
+      "notes": "~55 min · Book night before"
+    }
+  ],
+  "accommodation": [
+    {
+      "city": "London",
+      "property": "New 1BR Flat – Fitzrovia\n(Airbnb · Hosted by Aaron)",
+      "checkIn": "Sat 11 Jul · 3:00pm",
+      "checkOut": "Fri 17 Jul · 10:00am",
+      "nights": 6,
+      "address": "Tottenham Street, Greater London W1T 2AG",
+      "ref": "HMNXHHAY55",
+      "notes": "Contact Aaron for check-in. Quiet hours 11pm–8am."
+    },
+    {
+      "city": "Edinburgh",
+      "property": "Rose St Flat – 'Perfect Haven'\n(Airbnb · Hosted by Rachel)",
+      "checkIn": "Fri 17 Jul · 3:00pm",
+      "checkOut": "Wed 22 Jul · 11:00am",
+      "nights": 5,
+      "address": "Rose Street 3F1/194, Edinburgh EH2 4AZ",
+      "ref": "HMZSBBS32K",
+      "notes": "Key safe access. Instructions 48hrs before. Airlink 100 bus from airport."
+    },
+    {
+      "city": "Antwerp",
+      "property": "Numa Antwerp Opera\n1 Bedroom Apartment",
+      "checkIn": "Wed 22 Jul · from 15:00",
+      "checkOut": "Thu 23 Jul · by 11:00",
+      "nights": 1,
+      "address": "Frankrijklei 31, 2000 Antwerp, Belgium",
+      "ref": "6979.628.421",
+      "pin": "3458",
+      "notes": "No meals. Photo ID + credit card at check-in."
+    },
+    {
+      "city": "Antwerp",
+      "property": "B&B Hotel Antwerp\n(Tomorrowland base)",
+      "checkIn": "Thu 23 Jul",
+      "checkOut": "Mon 27 Jul",
+      "nights": 4,
+      "address": "Antwerp, Belgium",
+      "ref": "Add booking ref",
+      "notes": "4 nights · Tomorrowland base"
+    },
+    {
+      "city": "Ghent",
+      "property": "ONE TWO FOUR Hotel & Spa\nSuite with Balcony",
+      "checkIn": "Mon 27 Jul · 15:00–22:00",
+      "checkOut": "Thu 30 Jul · by 11:00",
+      "nights": 3,
+      "address": "Bagattenstraat 124, 9000 Ghent, Belgium",
+      "ref": "6499.955.766",
+      "pin": "5767",
+      "notes": "Breakfast included. +32 9 274 70 70. Notify arrival time in advance."
+    }
+  ],
+  "checklist": [
+    {
+      "dateLabel": "11–17 Jul",
+      "what": "🏠 London Airbnb – Fitzrovia, W1T 2AG",
+      "ref": "HMNXHHAY55",
+      "status": "✅ Confirmed",
+      "confirmed": true,
+      "notes": "Check-in Sat 11 Jul 3pm · Checkout Fri 17 Jul 10am"
+    },
+    {
+      "dateLabel": "17–22 Jul",
+      "what": "🏠 Edinburgh Airbnb – Rose St, EH2 4AZ",
+      "ref": "HMZSBBS32K",
+      "status": "✅ Confirmed",
+      "confirmed": true,
+      "notes": "Check-in Fri 17 Jul 3pm · Checkout Wed 22 Jul 11am · Key safe"
+    },
+    {
+      "dateLabel": "22–23 Jul",
+      "what": "🏠 Antwerp – Numa Antwerp Opera",
+      "ref": "6979.628.421 · PIN 3458",
+      "status": "✅ Confirmed",
+      "confirmed": true,
+      "notes": "Check-in Wed 22 Jul from 15:00 · Checkout Thu 23 Jul 11am"
+    },
+    {
+      "dateLabel": "23–27 Jul",
+      "what": "🏠 Antwerp – B&B Hotel (Tomorrowland base)",
+      "ref": "Add booking ref",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "4 nights · Thu 23 – Mon 27 Jul"
+    },
+    {
+      "dateLabel": "27–30 Jul",
+      "what": "🏠 Ghent – ONE TWO FOUR Hotel & Spa",
+      "ref": "6499.955.766 · PIN 5767",
+      "status": "✅ Confirmed",
+      "confirmed": true,
+      "notes": "Check-in Mon 27 Jul 15:00–22:00 · Checkout Thu 30 Jul by 11am · Breakfast incl"
+    },
+    {
+      "dateLabel": "11 Jul",
+      "what": "✈ CX162 SYD → HKG (departs 10:10)",
+      "ref": "DY64UG · Seat 31C",
+      "status": "✅ Confirmed",
+      "confirmed": true,
+      "notes": "Ticket 160 2128381843-44 · Premium Economy · 2PC bags"
+    },
+    {
+      "dateLabel": "11 Jul",
+      "what": "✈ CX255 HKG → LHR T3 (departs 23:15)",
+      "ref": "DY64UG · Seat 31C",
+      "status": "✅ Confirmed",
+      "confirmed": true,
+      "notes": "Arrives London 06:20 12 Jul"
+    },
+    {
+      "dateLabel": "22 Jul",
+      "what": "✈ SN2064 EDI → BRU (departs 12:50)",
+      "ref": "8YRZU8",
+      "status": "✅ Confirmed",
+      "confirmed": true,
+      "notes": "Brussels Airlines · Economy · Arrives 15:30 · ⚠ Check-in closes 11:50am"
+    },
+    {
+      "dateLabel": "30 Jul",
+      "what": "✈ CX294 BRU → HKG (departs 13:05)",
+      "ref": "DY64UG · Seat 31K",
+      "status": "✅ Confirmed",
+      "confirmed": true,
+      "notes": "Arrives HKG 06:35 31 Jul · ⚠ Be at airport by 10:05am"
+    },
+    {
+      "dateLabel": "1 Aug",
+      "what": "✈ CX181 HKG → SYD (departs 00:45)",
+      "ref": "DY64UG · Seat 31K",
+      "status": "✅ Confirmed",
+      "confirmed": true,
+      "notes": "Arrives Sydney 11:45"
+    },
+    {
+      "dateLabel": "15 Jul",
+      "what": "🚆 GWR: Paddington → Bath (09:30)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Book at gwr.com – advance tickets much cheaper"
+    },
+    {
+      "dateLabel": "15 Jul",
+      "what": "🚆 GWR: Bath → Paddington (18:43)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Same booking or separate"
+    },
+    {
+      "dateLabel": "17 Jul",
+      "what": "🚆 LNER: King's Cross → Edinburgh (09:30)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Seat reservation required · Arrives 13:40 · lner.co.uk"
+    },
+    {
+      "dateLabel": "20 Jul",
+      "what": "🚌 Highlands Day Trip – Glencoe (full day)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Guided tour · Early start ~07:30"
+    },
+    {
+      "dateLabel": "21 Jul",
+      "what": "⛳ Golf – Braid Hills OR North Berwick",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Braid Hills: edinburghleisure.co.uk ~£42 · North Berwick: ~£320"
+    },
+    {
+      "dateLabel": "21 Jul",
+      "what": "🥃 Scotch Whisky Experience",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Castlehill, Royal Mile · Book at scotchwhiskyexperience.co.uk · ~£20"
+    },
+    {
+      "dateLabel": "21 Jul",
+      "what": "🍽 Special Dinner – The Kitchin / Timberyard",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Book ahead – The Kitchin in Leith, Tue evening"
+    },
+    {
+      "dateLabel": "12 Jul",
+      "what": "🍖 Hawksmoor Seven Dials (12pm)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Sunday roast reservation"
+    },
+    {
+      "dateLabel": "12 Jul",
+      "what": "🏛 British Museum Guided Tour (2pm)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "2:00–3:30pm"
+    },
+    {
+      "dateLabel": "12 Jul",
+      "what": "🎭 The Play That Goes Wrong (7pm)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Duchess Theatre"
+    },
+    {
+      "dateLabel": "13 Jul",
+      "what": "🚶 Royal London Walking Tour (10am)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Buckingham Palace · Westminster"
+    },
+    {
+      "dateLabel": "13 Jul",
+      "what": "🫖 Fortnum & Mason Afternoon Tea (1:45pm)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Confirm reservation"
+    },
+    {
+      "dateLabel": "13 Jul",
+      "what": "🎵 ABBA Voyage (7:45pm)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "ABBA Arena Stratford"
+    },
+    {
+      "dateLabel": "14 Jul",
+      "what": "🏰 Tower of London (9:30am)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Pre-book online – skip queues"
+    },
+    {
+      "dateLabel": "14 Jul",
+      "what": "🌿 Sky Garden (2:15pm)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Free timed entry – book NOW at skygarden.london"
+    },
+    {
+      "dateLabel": "16 Jul",
+      "what": "🎭 Oh Mary! (8:45pm)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Trafalgar Theatre"
+    },
+    {
+      "dateLabel": "18 Jul",
+      "what": "🏰 Edinburgh Old Town Walking Tour (10am)",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "10:00–12:30"
+    },
+    {
+      "dateLabel": "18 Jul",
+      "what": "🎵 Jazz Festival Evening Show",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Assembly Rooms, George St · edinburghjazzfestival.com"
+    },
+    {
+      "dateLabel": "29 Jul",
+      "what": "🏛 Ghent Altarpiece – St Bavo's Cathedral",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Pre-book timed entry NOW at visitgent.be · Limited daily slots"
+    },
+    {
+      "dateLabel": "29 Jul",
+      "what": "🍽 Ghent Special Dinner",
+      "status": "⬜ To Book",
+      "confirmed": false,
+      "notes": "Options: Hof van Cleve (hofvancleve.com) · Le Julien (lejulien.be) · Restaurant Moscou"
+    }
+  ]
+}
