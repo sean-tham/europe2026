@@ -37,6 +37,16 @@ export function ActivityCard({ activity }) {
             {transport && <div><strong>Transport:</strong> {transport}</div>}
             {details && <div><strong>Details:</strong> {details}</div>}
             {tips && <div><strong>Tips:</strong> {tips}</div>}
+            {venue && (
+              <a
+                className="maps-link"
+                href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(venue)}`}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Open in Google Maps ↗
+              </a>
+            )}
           </div>
         )}
       </div>
